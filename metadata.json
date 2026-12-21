@@ -1,0 +1,6 @@
+{
+  "name": "agent-gate",
+  "description": "Local-first security firewall, command policy engine, secret redactor, and real-time audit dashboard for AI coding agents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
